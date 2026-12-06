@@ -60,8 +60,8 @@ Bachelor's Capstone Project (**PFE – Licence Sciences et Techniques, Ingénier
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/hsnaymane/<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com/hsnaymane/codebert-ai-code-detector.git
+cd codebert-ai-code-detector
 ```
 
 ### 2. Install dependencies
