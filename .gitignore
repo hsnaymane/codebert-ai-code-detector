@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Large model weights & datasets (exceed GitHub 100 MB limit)
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.h5
+*.onnx
+*.parquet
+*.csv
+*.jsonl
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment & OS
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
