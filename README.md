@@ -37,7 +37,7 @@ Bachelor's Capstone Project (**PFE – Licence Sciences et Techniques, Ingénier
 
 ```text
 ├── assets/                          # UI, pipeline, and benchmark figures
-├── codebert_hmcorp_merged/          # Tokenizer & model config (place model.safetensors here)
+├── codebert_hmcorp_merged/          # Tokenizer & model config
 ├── docs/
 │   └── PFE-IDDL-5.1.pdf             # Full Bachelor's thesis report (French)
 ├── notebooks/
